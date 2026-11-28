@@ -6,8 +6,9 @@ Tipografía matemática que combina la estética de *math italic* con trazos de 
 
 | Glifo | Uso habitual | Ejemplo |
 | :--- | :--- | :--- |
+| **`i`** | Raíz de $-1$, número imaginario | $\sqrt{-1} = i$ |
 | **`e`** | Constante de Euler | $e^{i\pi} + 1 = 0$ |
-| **`c`** | Constante de velocidad (p. ej., velocidad de la luz) | $E = mc^2$ |
+| **`c`** | Velocidad de la luz | $E = mc^2$ |
 | **`t`** | Transposición matricial y variantes de índice | $A^{\mathrm{t}}$ |
 
 ### Letras claudias (*Litterae Claudianae*)
